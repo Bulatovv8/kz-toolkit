@@ -1,6 +1,7 @@
 # kz-toolkit
 
 [![CI](https://github.com/Bulatovv8/kz-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Bulatovv8/kz-toolkit/actions/workflows/ci.yml)
+[![Live NBK feed](https://github.com/Bulatovv8/kz-toolkit/actions/workflows/live-nbk.yml/badge.svg)](https://github.com/Bulatovv8/kz-toolkit/actions/workflows/live-nbk.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)
 ![License](https://img.shields.io/badge/license-MIT-blue)
