@@ -46,7 +46,7 @@
     "check:live": "npm run build && node scripts/check-nbk-live.mjs"
   },
   "devDependencies": {
-    "typescript": "^5.9.0",
+    "typescript": "^7.1.2",
     "vitest": "^3.2.0"
   }
 }
