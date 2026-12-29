@@ -1,0 +1,51 @@
+{
+  "name": "kz-toolkit",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript utilities for Kazakhstan: IIN/BIN, IBAN, BIK validation, fiscal receipt QR parsing and National Bank exchange rates.",
+  "keywords": [
+    "kazakhstan",
+    "iin",
+    "bin",
+    "iban",
+    "bik",
+    "receipt",
+    "ofd",
+    "exchange-rates",
+    "nbk",
+    "kzt",
+    "validation"
+  ],
+  "license": "MIT",
+  "author": "Artur Bulatov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bulatovv8/kz-toolkit.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
